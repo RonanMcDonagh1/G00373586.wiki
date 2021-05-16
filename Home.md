@@ -12,4 +12,6 @@ To toggle on and off a flashlight so the user can shine their flashlight as part
 
 The flashlight is done by integrating a cordova plugin for the flashlight and the teams data and win/loss/tie data is provided by an API and then displayed in the application
 
+Below is a picture of the situation needing the flashlight, a crowd using their lights at a game
+
 ![Here is a crowd using their lights at a game](https://i.imgur.com/Ec8DlKO.jpg)
